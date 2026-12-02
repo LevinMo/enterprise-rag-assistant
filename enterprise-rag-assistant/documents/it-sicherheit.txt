@@ -1,0 +1,5 @@
+IT-Sicherheitsrichtlinie – fiktive Nordlicht GmbH, Version 1.0
+Für alle Unternehmenskonten ist Mehrfaktorauthentifizierung (MFA) verpflichtend.
+Ein vermuteter Sicherheitsvorfall muss unverzüglich an das interne IT-Sicherheitsteam gemeldet werden. Verdächtige Dateien dürfen nicht geöffnet werden.
+Vertrauliche Kundendaten dürfen nicht in öffentliche KI-Dienste eingegeben werden.
+Zugriffsrechte werden nach dem Prinzip der geringsten Berechtigung vergeben und quartalsweise überprüft.
